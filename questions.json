@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "question": "Apa ibukota Indonesia?",
+        "options": ["Jakarta", "Bandung", "Surabaya", "Medan"],
+        "answer": "Jakarta"
+    },
+    {
+        "id": 2,
+        "question": "Siapakah presiden pertama Indonesia?",
+        "options": ["Soekarno", "Soeharto", "B.J. Habibie", "Joko Widodo"],
+        "answer": "Soekarno"
+    },
+    {
+        "id": 3,
+        "question": "Berapa hasil dari 5 + 7?",
+        "options": ["10", "11", "12", "13"],
+        "answer": "12"
+    },
+    {
+        "id": 4,
+        "question": "Gunung tertinggi di dunia adalah...",
+        "options": ["Gunung Everest", "Gunung K2", "Gunung Kangchenjunga", "Gunung Lhotse"],
+        "answer": "Gunung Everest"
+    },
+    {
+        "id": 5,
+        "question": "Bahasa pemrograman apa yang paling populer di dunia saat ini?",
+        "options": ["Python", "JavaScript", "Java", "C++"],
+        "answer": "Python"
+    }
+]

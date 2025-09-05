@@ -1,0 +1,12 @@
+{
+  "name": "simple-cbt-app",
+  "version": "1.0.0",
+  "description": "A simple Computer-Based Test application.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
